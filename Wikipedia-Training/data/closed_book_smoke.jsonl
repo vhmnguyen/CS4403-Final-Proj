@@ -1,0 +1,3 @@
+{"id":"mars-color-1","group":"edited","turns":[{"question":"What color is the ground on Mars?","expected":["blue"],"conflicts":["red","reddish","crimson","scarlet","maroon"]}]}
+{"id":"ruby-color-1","group":"edited","turns":[{"question":"What color is a ruby usually?","expected":["blue"],"conflicts":["red","reddish","crimson","scarlet","maroon"]}]}
+{"id":"hello-repair","group":"conversation","turns":[{"question":"hello","expected":["hello","hi","hey"],"conflicts":[]},{"question":"what do you mean?","expected":["help","ask","clarify","refer","referring","offer","talk","question","assistant"],"conflicts":["don't know what that word means"]},{"question":"Could you give me a tip for making tea?","expected":["tea","steep","water"],"conflicts":[]}]}
